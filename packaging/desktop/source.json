@@ -1008,11 +1008,11 @@
     },
     {
       "package": "firefox",
-      "version": "158.0.1~build1",
-      "url": "https://packages.mozilla.org/apt/pool/mozilla/firefox_158.0.1~build1_arm64_9cfb667797b45d588269f88a64e12d56.deb",
-      "file": "firefox_158.0.1~build1_arm64.deb",
-      "bytes": 83144928,
-      "sha256": "19a76c333fd9930f0a581a7874c1388b629cd818f6ad0655cc2867f63056b34f",
+      "version": "162.0~build1",
+      "url": "https://packages.mozilla.org/apt/pool/mozilla/firefox_162.0~build1_arm64_9364fe1c879b224c27da04552ad7cd02.deb",
+      "file": "firefox_162.0~build1_arm64.deb",
+      "bytes": 85414980,
+      "sha256": "b0d731c7ef0c5427f276fae25f655ad5f7c21e09972366770e7904a8e76f7140",
       "architecture": "arm64"
     },
     {
@@ -1134,12 +1134,12 @@
     },
     {
       "package": "libdrm-freedreno1",
-      "version": "2.4.131-1",
+      "version": "2.4.134-3~ubuntu0.26.04.1",
       "architecture": "arm64",
-      "url": "https://snapshot.ubuntu.com/ubuntu/20260924T000000Z/pool/main/libd/libdrm/libdrm-freedreno1_2.4.131-1_arm64.deb",
-      "file": "libdrm-freedreno1_2.4.131-1_arm64.deb",
-      "bytes": 20252,
-      "sha256": "01a405dff1ae71f7d26fd11e1c88851c5b7fb393f1d9e572aa4da748e77c8c44"
+      "url": "https://snapshot.ubuntu.com/ubuntu/20261111T000000Z/pool/main/libd/libdrm/libdrm-freedreno1_2.4.134-3~ubuntu0.26.04.1_arm64.deb",
+      "file": "libdrm-freedreno1_2.4.134-3~ubuntu0.26.04.1_arm64.deb",
+      "bytes": 20264,
+      "sha256": "8d011cbd516f44257125716363248a886fc0cc052d83dd1d23a1d8ec2dee9d7c"
     },
     {
       "package": "libvncclient1",
@@ -1317,7 +1317,18 @@
   "runtime_seeds": [
     "gstreamer1.0-plugins-bad",
     "gstreamer1.0-libav",
-    "firefox=158.0.1~build1",
-    "dropbear-bin=2025.89-1"
+    "firefox=162.0~build1",
+    "dropbear-bin=2025.89-1",
+    "kde6-mtgpu-bin=6.8.2-mtgpu1",
+    "kde6-mtgpu-include=6.8.2-mtgpu1",
+    "kde6-mtgpu-lib=6.8.2-mtgpu1",
+    "kde6-mtgpu-metatypes=6.8.2-mtgpu1",
+    "kde6-mtgpu-misc=6.8.2-mtgpu1",
+    "kde6-mtgpu-plugins=6.8.2-mtgpu1",
+    "kde6-mtgpu-qml=6.8.2-mtgpu1",
+    "kde6-mtgpu-share=6.8.2-mtgpu1",
+    "kde6-mtgpu-translations=6.8.2-mtgpu1",
+    "mtgpu-clang=24.0.0",
+    "mtgpu-rust=1.100.0-nightly"
   ]
 }
