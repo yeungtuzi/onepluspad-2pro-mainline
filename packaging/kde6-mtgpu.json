@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "purpose": "KDE Plasma 6.8 (MTGPU/M1000 arm64) desktop stack inputs for the erhai desktop rootfs. Not built here: taken from kde6-mtgpu/dist (workspace) and chromium-build/debs (AIBOOK).",
+  "components": [
+    {
+      "package": "kde6-mtgpu",
+      "version": "6.8.2-mtgpu1",
+      "architecture": "all",
+      "file": "kde6-mtgpu_6.8.2-mtgpu1_all.deb",
+      "bytes": 608,
+      "sha256": "7b0f07736e82374250148bc0007d7f25062c8885cdc931962f30f81f03a8d4d9"
+    },
+    {
+      "package": "kde6-mtgpu-bin",
+      "version": "6.8.2-mtgpu1",
+      "architecture": "arm64",
+      "file": "kde6-mtgpu-bin_6.8.2-mtgpu1_arm64.deb",
+      "bytes": 40191108,
+      "sha256": "c6b53506489f9afa3d308a3453d7415bf7403f4d13f1d25be35d8d51760e54cc"
+    },
+    {
+      "package": "kde6-mtgpu-include",
+      "version": "6.8.2-mtgpu1",
+      "architecture": "arm64",
+      "file": "kde6-mtgpu-include_6.8.2-mtgpu1_arm64.deb",
+      "bytes": 6517320,
+      "sha256": "6e2ee3ec6d7d47cea4beedc950b660afd8f55c6fcd808035fcd63b5daae15ce0"
+    },
+    {
+      "package": "kde6-mtgpu-lib",
+      "version": "6.8.2-mtgpu1",
+      "architecture": "arm64",
+      "file": "kde6-mtgpu-lib_6.8.2-mtgpu1_arm64.deb",
+      "bytes": 95303718,
+      "sha256": "c172b530af85909fff7ffd72153bc2aede7aa40e57206d38415f7a5f3a4fb4b5"
+    },
+    {
+      "package": "kde6-mtgpu-metatypes",
+      "version": "6.8.2-mtgpu1",
+      "architecture": "arm64",
+      "file": "kde6-mtgpu-metatypes_6.8.2-mtgpu1_arm64.deb",
+      "bytes": 325094,
+      "sha256": "c1798a73d3f99ddb7e73e037e41d550f1833280c9fb0e0ca25ea6a9f6e13d2d4"
+    },
+    {
+      "package": "kde6-mtgpu-misc",
+      "version": "6.8.2-mtgpu1",
+      "architecture": "arm64",
+      "file": "kde6-mtgpu-misc_6.8.2-mtgpu1_arm64.deb",
+      "bytes": 1318,
+      "sha256": "1c8ef28c0ddaf0198329d660a6f07c80429fc38671554e3e3754bb77fd5009d6"
+    },
+    {
+      "package": "kde6-mtgpu-plugins",
+      "version": "6.8.2-mtgpu1",
+      "architecture": "arm64",
+      "file": "kde6-mtgpu-plugins_6.8.2-mtgpu1_arm64.deb",
+      "bytes": 22995162,
+      "sha256": "b6d106402ec02a0d57a074b18b13443ef467ece1dbfb6f8b71b801c3a293e560"
+    },
+    {
+      "package": "kde6-mtgpu-qml",
+      "version": "6.8.2-mtgpu1",
+      "architecture": "arm64",
+      "file": "kde6-mtgpu-qml_6.8.2-mtgpu1_arm64.deb",
+      "bytes": 12040772,
+      "sha256": "e755dfa31d09997d79a0d980040b463bd9372587d8b781156861d02d8ab764ea"
+    },
+    {
+      "package": "kde6-mtgpu-share",
+      "version": "6.8.2-mtgpu1",
+      "architecture": "arm64",
+      "file": "kde6-mtgpu-share_6.8.2-mtgpu1_arm64.deb",
+      "bytes": 641890296,
+      "sha256": "c276356efa13b62f4143128e3b78a864a2aa24a85f10997f84b5f37168cad5df"
+    },
+    {
+      "package": "kde6-mtgpu-translations",
+      "version": "6.8.2-mtgpu1",
+      "architecture": "arm64",
+      "file": "kde6-mtgpu-translations_6.8.2-mtgpu1_arm64.deb",
+      "bytes": 2104418,
+      "sha256": "47199dbe1ce78591c9320fb97550172e5879d8e4bd6601608024af9f973899bb"
+    },
+    {
+      "package": "mtgpu-clang",
+      "version": "24.0.0",
+      "architecture": "arm64",
+      "file": "mtgpu-clang_24.0.0_arm64.deb",
+      "bytes": 579930044,
+      "sha256": "bb94add96a1a83cd1ea99c545c3d07966583e91d0a34e4fc192b9f26aeb40034"
+    },
+    {
+      "package": "mtgpu-rust",
+      "version": "1.100.0-nightly",
+      "architecture": "arm64",
+      "file": "mtgpu-rust_1.100.0-nightly_arm64.deb",
+      "bytes": 309660098,
+      "sha256": "01ab110340e40cdd22ef9ce2612a018550d9f47d28d4356a9a48dd58b929f17e"
+    }
+  ],
+  "meta_excluded": {
+    "package": "kde6-mtgpu",
+    "file": "kde6-mtgpu_6.8.2-mtgpu1_all.deb",
+    "reason": "meta package Depends uses a doubled package prefix (kde6-mtgpu-kde6-mtgpu-*); no matching packages exist. Install the 9 component debs directly."
+  },
+  "not_installed": {
+    "package": "mtgpu-chromium",
+    "file": "mtgpu-chromium_157.0.8103.38_arm64.deb",
+    "bytes": 175231614,
+    "source": "AIBOOK /home/lf/chromium-build/debs/ (size recorded only; not copied)"
+  },
+  "installed_components": [
+    "kde6-mtgpu-bin",
+    "kde6-mtgpu-include",
+    "kde6-mtgpu-lib",
+    "kde6-mtgpu-metatypes",
+    "kde6-mtgpu-misc",
+    "kde6-mtgpu-plugins",
+    "kde6-mtgpu-qml",
+    "kde6-mtgpu-share",
+    "kde6-mtgpu-translations",
+    "mtgpu-clang",
+    "mtgpu-rust"
+  ]
+}
