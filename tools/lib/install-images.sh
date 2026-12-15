@@ -21,7 +21,6 @@ mkdir -p /work/images
 
 cat >"$root/etc/fstab" <<'EOF'
 PARTLABEL=linux_rootfs / ext4 defaults,noatime 0 1
-PARTLABEL=linux_data /home ext4 defaults,noatime 0 2
 EOF
 printf 'erhai\n' >"$root/etc/hostname"
 printf '127.0.0.1 localhost\n127.0.1.1 erhai\n::1 localhost ip6-localhost ip6-loopback\n' >"$root/etc/hosts"
